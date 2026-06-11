@@ -4,7 +4,7 @@ A modern web application built with React, TypeScript, Tailwind CSS, and Supabas
 
 ---
 
-## 🗂 Project Structure
+## Project Structure
 
 ```
 teamhomnox/
@@ -25,7 +25,7 @@ teamhomnox/
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 | Layer       | Technology                        |
 |-------------|-----------------------------------|
@@ -37,7 +37,7 @@ teamhomnox/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -82,7 +82,7 @@ npm run build
 
 ---
 
-## 🗄 Database Migrations
+## Database Migrations
 
 Supabase migration files are stored in `supabase/migrations/`. To apply migrations, use the [Supabase CLI](https://supabase.com/docs/guides/cli):
 
@@ -92,7 +92,7 @@ supabase db push
 
 ---
 
-## 📋 Available Scripts
+## Available Scripts
 
 | Command           | Description                        |
 |-------------------|------------------------------------|
